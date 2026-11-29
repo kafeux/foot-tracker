@@ -1,31 +1,6 @@
 {
   "France": [
     {
-      "date": "Samedi 28 novembre",
-      "heure": "15:00",
-      "affiche": "Bayonne - Club Franciscain Coupe de France"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "16:00",
-      "affiche": "Union Cosnoise - Sedan Coupe de France"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "16:15",
-      "affiche": "Angers - Lens Ligue 1"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "18:00",
-      "affiche": "Saint-Étienne - Villefranche Coupe de France"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "19:45",
-      "affiche": "Nice - Troyes Ligue 1"
-    },
-    {
       "date": "Dimanche 29 novembre",
       "heure": "14:00",
       "affiche": "Auxerre - Marseille Ligue 1"
@@ -44,14 +19,19 @@
       "date": "Dimanche 29 novembre",
       "heure": "19:45",
       "affiche": "Lyon - Monaco Ligue 1"
+    },
+    {
+      "date": "Vendredi 4 décembre",
+      "heure": "19:00",
+      "affiche": "Grenoble - Guingamp Ligue 2"
+    },
+    {
+      "date": "Vendredi 4 décembre",
+      "heure": "19:45",
+      "affiche": "Toulouse - PSG Ligue 1"
     }
   ],
   "Angleterre": [
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "12:30",
-      "affiche": "Preston - Norwich Championship"
-    },
     {
       "date": "Dimanche 29 novembre",
       "heure": "01:30",
@@ -73,12 +53,12 @@
       "affiche": "Celta Vigo - Villarreal Liga"
     },
     {
-      "date": "Mardi 1 décembre",
+      "date": "Lundi 30 novembre",
       "heure": "12:15",
       "affiche": "Buriram United - Kyoto Sanga Ligue des champions d'Asie"
     },
     {
-      "date": "Mardi 1 décembre",
+      "date": "Lundi 30 novembre",
       "heure": "20:00",
       "affiche": "Coventry - Ipswich Premier League"
     },
@@ -99,41 +79,6 @@
     }
   ],
   "Espagne": [
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "12:00",
-      "affiche": "Hertha BSC - Karlsruhe Bundesliga 2"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "13:00",
-      "affiche": "Betis Séville - Rayo Vallecano Liga"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "14:30",
-      "affiche": "Mayence - Union Berlin Bundesliga"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "15:15",
-      "affiche": "Malaga - Athletic Bilbao Liga"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "15:30",
-      "affiche": "Arouca - Rio Ave Primeira Liga"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "17:30",
-      "affiche": "Elche - Atlético Madrid Liga"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "20:00",
-      "affiche": "Real Madrid - Alavés Liga"
-    },
     {
       "date": "Dimanche 29 novembre",
       "heure": "12:30",
@@ -198,24 +143,19 @@
       "date": "Mercredi 2 décembre",
       "heure": "20:30",
       "affiche": "FC Barcelone - Atlético Madrid Liga"
+    },
+    {
+      "date": "Vendredi 4 décembre",
+      "heure": "19:30",
+      "affiche": "Bayern Munich - Paderborn Bundesliga"
+    },
+    {
+      "date": "Vendredi 4 décembre",
+      "heure": "20:00",
+      "affiche": "Alavés - Espanyol Barcelone Liga"
     }
   ],
   "Italie": [
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "01:00",
-      "affiche": "Columbus Crew - Inter Miami MLS"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "14:00",
-      "affiche": "Frosinone - Parme Serie A"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "17:00",
-      "affiche": "Torino - Lazio Rome Serie A"
-    },
     {
       "date": "Dimanche 29 novembre",
       "heure": "11:30",
@@ -239,12 +179,12 @@
   ],
   "Allemagne": [
     {
-      "date": "Mardi 1 décembre",
+      "date": "Lundi 30 novembre",
       "heure": "17:00",
       "affiche": "Stuttgart - Dynamo Dresde Coupe d'Allemagne"
     },
     {
-      "date": "Mardi 1 décembre",
+      "date": "Lundi 30 novembre",
       "heure": "19:45",
       "affiche": "Bayern Munich - Hertha BSC Coupe d'Allemagne"
     },
@@ -261,7 +201,7 @@
   ],
   "Europe": [
     {
-      "date": "Mardi 1 décembre",
+      "date": "Lundi 30 novembre",
       "heure": "10:00",
       "affiche": "Kashiwa Reysol - Công An Nhân Dân Ligue des champions d'Asie"
     },
@@ -277,41 +217,6 @@
     }
   ],
   "Autres": [
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "03:00",
-      "affiche": "Real Salt Lake - Vancouver Whitecaps MLS"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "05:00",
-      "affiche": "Kyoto Sanga - Cerezo Osaka J-League"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "12:15",
-      "affiche": "Al-Hazem - Al-Nassr Saudi Pro League"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "14:20",
-      "affiche": "Al-Ettifaq - Al-Hilal Saudi Pro League"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "17:45",
-      "affiche": "PSV Eindhoven - GO Ahead Eagles Eredivisie"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "19:30",
-      "affiche": "Houston Dynamo - San Jose Earthquakes MLS"
-    },
-    {
-      "date": "Samedi 28 novembre",
-      "heure": "21:30",
-      "affiche": "Philadelphia Union - New England Revolution MLS"
-    },
     {
       "date": "Dimanche 29 novembre",
       "heure": "23:30",
