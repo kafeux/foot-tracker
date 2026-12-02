@@ -39,19 +39,14 @@
       "date": "Dimanche 6 décembre",
       "heure": "19:45",
       "affiche": "Marseille - Nice Ligue 1"
+    },
+    {
+      "date": "Lundi 7 décembre",
+      "heure": "19:45",
+      "affiche": "Rodez - Reims Ligue 2"
     }
   ],
   "Angleterre": [
-    {
-      "date": "Aujourd'hui",
-      "heure": "12:15",
-      "affiche": "Buriram United - Kyoto Sanga Ligue des champions d'Asie"
-    },
-    {
-      "date": "Aujourd'hui",
-      "heure": "20:00",
-      "affiche": "Coventry - Ipswich Premier League"
-    },
     {
       "date": "Mercredi 2 décembre",
       "heure": "19:30",
@@ -183,6 +178,11 @@
       "date": "Dimanche 6 décembre",
       "heure": "20:00",
       "affiche": "Atlético Madrid - Betis Séville Liga"
+    },
+    {
+      "date": "Lundi 7 décembre",
+      "heure": "20:00",
+      "affiche": "FC Séville - Malaga Liga"
     }
   ],
   "Italie": [
@@ -205,19 +205,14 @@
       "date": "Dimanche 6 décembre",
       "heure": "17:00",
       "affiche": "Juventus Turin - Udinese Serie A"
+    },
+    {
+      "date": "Lundi 7 décembre",
+      "heure": "17:30",
+      "affiche": "Venise - Sassuolo Serie A"
     }
   ],
   "Allemagne": [
-    {
-      "date": "Aujourd'hui",
-      "heure": "17:00",
-      "affiche": "Stuttgart - Dynamo Dresde Coupe d'Allemagne"
-    },
-    {
-      "date": "Aujourd'hui",
-      "heure": "19:45",
-      "affiche": "Bayern Munich - Hertha BSC Coupe d'Allemagne"
-    },
     {
       "date": "Mercredi 2 décembre",
       "heure": "17:00",
@@ -230,11 +225,6 @@
     }
   ],
   "Europe": [
-    {
-      "date": "Aujourd'hui",
-      "heure": "10:00",
-      "affiche": "Kashiwa Reysol - Công An Nhân Dân Ligue des champions d'Asie"
-    },
     {
       "date": "Mercredi 2 décembre",
       "heure": "10:00",
