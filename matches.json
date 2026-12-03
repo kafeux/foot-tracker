@@ -48,16 +48,6 @@
   ],
   "Angleterre": [
     {
-      "date": "Mercredi 2 décembre",
-      "heure": "19:30",
-      "affiche": "Manchester City - Leeds Premier League"
-    },
-    {
-      "date": "Mercredi 2 décembre",
-      "heure": "20:15",
-      "affiche": "Newcastle - Manchester United Premier League"
-    },
-    {
       "date": "Jeudi 3 décembre",
       "heure": "20:00",
       "affiche": "Tottenham - Fulham Premier League"
@@ -81,19 +71,19 @@
       "date": "Dimanche 6 décembre",
       "heure": "12:00",
       "affiche": "Burnley - Preston Championship"
+    },
+    {
+      "date": "Mardi 8 décembre",
+      "heure": "17:45",
+      "affiche": "Villarreal - Sabah FA Ligue des Champions"
+    },
+    {
+      "date": "Mardi 8 décembre",
+      "heure": "20:00",
+      "affiche": "Manchester United - RB Leipzig Ligue des Champions"
     }
   ],
   "Espagne": [
-    {
-      "date": "Mercredi 2 décembre",
-      "heure": "18:00",
-      "affiche": "Real Sociedad - Real Madrid Liga"
-    },
-    {
-      "date": "Mercredi 2 décembre",
-      "heure": "20:30",
-      "affiche": "FC Barcelone - Atlético Madrid Liga"
-    },
     {
       "date": "Vendredi 4 décembre",
       "heure": "19:30",
@@ -212,35 +202,13 @@
       "affiche": "Venise - Sassuolo Serie A"
     }
   ],
-  "Allemagne": [
-    {
-      "date": "Mercredi 2 décembre",
-      "heure": "17:00",
-      "affiche": "Bayer Leverkusen - RB Leipzig Coupe d'Allemagne"
-    },
-    {
-      "date": "Mercredi 2 décembre",
-      "heure": "19:45",
-      "affiche": "Francfort - Borussia Dortmund Coupe d'Allemagne"
-    }
-  ],
-  "Europe": [
-    {
-      "date": "Mercredi 2 décembre",
-      "heure": "10:00",
-      "affiche": "Jeonbuk Motors - Gamba Osaka Ligue des champions d'Asie"
-    },
-    {
-      "date": "Mercredi 2 décembre",
-      "heure": "12:15",
-      "affiche": "Port FC - Kashima Antlers Ligue des champions d'Asie"
-    }
-  ],
+  "Allemagne": [],
+  "Europe": [],
   "Autres": [
     {
-      "date": "Mercredi 2 décembre",
-      "heure": "20:00",
-      "affiche": "Côme - Cremonese Coupe d'Italie"
+      "date": "Jeudi 3 décembre",
+      "heure": "17:30",
+      "affiche": "Al-Hilal - Al Diriyah Saudi Pro League"
     },
     {
       "date": "Jeudi 3 décembre",
@@ -249,8 +217,23 @@
     },
     {
       "date": "Vendredi 4 décembre",
+      "heure": "15:15",
+      "affiche": "Al-Ahli Saudi - Al-Faisaly FC Saudi Pro League"
+    },
+    {
+      "date": "Vendredi 4 décembre",
       "heure": "17:00",
       "affiche": "Galatasaray - Rizespor Süper Lig"
+    },
+    {
+      "date": "Vendredi 4 décembre",
+      "heure": "17:30",
+      "affiche": "Al-Nassr - Al-Qadisiyah FC Saudi Pro League"
+    },
+    {
+      "date": "Vendredi 4 décembre",
+      "heure": "21:15",
+      "affiche": "Allemagne F - Pérou F Match amical féminin"
     },
     {
       "date": "Samedi 5 décembre",
