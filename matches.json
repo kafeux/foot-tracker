@@ -44,14 +44,14 @@
       "date": "Lundi 7 décembre",
       "heure": "19:45",
       "affiche": "Rodez - Reims Ligue 2"
+    },
+    {
+      "date": "Mercredi 9 décembre",
+      "heure": "20:00",
+      "affiche": "Lens - Bodo Glimt Ligue des Champions"
     }
   ],
   "Angleterre": [
-    {
-      "date": "Jeudi 3 décembre",
-      "heure": "20:00",
-      "affiche": "Tottenham - Fulham Premier League"
-    },
     {
       "date": "Samedi 5 décembre",
       "heure": "12:30",
@@ -173,6 +173,11 @@
       "date": "Lundi 7 décembre",
       "heure": "20:00",
       "affiche": "FC Séville - Malaga Liga"
+    },
+    {
+      "date": "Mercredi 9 décembre",
+      "heure": "17:45",
+      "affiche": "Betis Séville - Côme Ligue des Champions"
     }
   ],
   "Italie": [
@@ -205,16 +210,6 @@
   "Allemagne": [],
   "Europe": [],
   "Autres": [
-    {
-      "date": "Jeudi 3 décembre",
-      "heure": "17:30",
-      "affiche": "Al-Hilal - Al Diriyah Saudi Pro League"
-    },
-    {
-      "date": "Jeudi 3 décembre",
-      "heure": "19:45",
-      "affiche": "Caen - Cannes Ligue 3"
-    },
     {
       "date": "Vendredi 4 décembre",
       "heure": "15:15",
