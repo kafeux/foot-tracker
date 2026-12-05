@@ -1,16 +1,6 @@
 {
   "France": [
     {
-      "date": "Vendredi 4 décembre",
-      "heure": "19:00",
-      "affiche": "Clermont Foot - Metz Ligue 2"
-    },
-    {
-      "date": "Vendredi 4 décembre",
-      "heure": "19:45",
-      "affiche": "Toulouse - PSG Ligue 1"
-    },
-    {
       "date": "Samedi 5 décembre",
       "heure": "13:00",
       "affiche": "Dunkerque - Red Star Ligue 2"
@@ -49,6 +39,11 @@
       "date": "Mercredi 9 décembre",
       "heure": "20:00",
       "affiche": "Lens - Bodo Glimt Ligue des Champions"
+    },
+    {
+      "date": "Jeudi 10 décembre",
+      "heure": "17:45",
+      "affiche": "Marseille - Celta Vigo Ligue Europa"
     }
   ],
   "Angleterre": [
@@ -84,21 +79,6 @@
     }
   ],
   "Espagne": [
-    {
-      "date": "Vendredi 4 décembre",
-      "heure": "19:30",
-      "affiche": "Bayern Munich - Paderborn Bundesliga"
-    },
-    {
-      "date": "Vendredi 4 décembre",
-      "heure": "20:00",
-      "affiche": "Alavés - Espanyol Barcelone Liga"
-    },
-    {
-      "date": "Vendredi 4 décembre",
-      "heure": "20:15",
-      "affiche": "Sporting CP - Maritimo Primeira Liga"
-    },
     {
       "date": "Samedi 5 décembre",
       "heure": "12:00",
@@ -211,26 +191,6 @@
   "Europe": [],
   "Autres": [
     {
-      "date": "Vendredi 4 décembre",
-      "heure": "15:15",
-      "affiche": "Al-Ahli Saudi - Al-Faisaly FC Saudi Pro League"
-    },
-    {
-      "date": "Vendredi 4 décembre",
-      "heure": "17:00",
-      "affiche": "Galatasaray - Rizespor Süper Lig"
-    },
-    {
-      "date": "Vendredi 4 décembre",
-      "heure": "17:30",
-      "affiche": "Al-Nassr - Al-Qadisiyah FC Saudi Pro League"
-    },
-    {
-      "date": "Vendredi 4 décembre",
-      "heure": "21:15",
-      "affiche": "Allemagne F - Pérou F Match amical féminin"
-    },
-    {
       "date": "Samedi 5 décembre",
       "heure": "13:45",
       "affiche": "Thionville Lusitanos - Quevilly Ligue 3"
@@ -254,6 +214,11 @@
       "date": "Dimanche 6 décembre",
       "heure": "16:00",
       "affiche": "Trabzonspor - Çorum FK Süper Lig"
+    },
+    {
+      "date": "Jeudi 10 décembre",
+      "heure": "19:45",
+      "affiche": "Orléans - Caen Ligue 3"
     }
   ]
 }
