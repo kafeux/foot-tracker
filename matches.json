@@ -1,16 +1,6 @@
 {
   "France": [
     {
-      "date": "Samedi 5 décembre",
-      "heure": "16:15",
-      "affiche": "Lille - Auxerre Ligue 1"
-    },
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "19:45",
-      "affiche": "Monaco - Angers Ligue 1"
-    },
-    {
       "date": "Dimanche 6 décembre",
       "heure": "14:00",
       "affiche": "Troyes - Lyon Ligue 1"
@@ -39,29 +29,19 @@
       "date": "Jeudi 10 décembre",
       "heure": "17:45",
       "affiche": "Marseille - Celta Vigo Ligue Europa"
+    },
+    {
+      "date": "Vendredi 11 décembre",
+      "heure": "19:00",
+      "affiche": "Guingamp - Dijon Ligue 2"
+    },
+    {
+      "date": "Vendredi 11 décembre",
+      "heure": "19:45",
+      "affiche": "Auxerre - Toulouse Ligue 1"
     }
   ],
   "Angleterre": [
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "12:30",
-      "affiche": "Chelsea - Liverpool Premier League"
-    },
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "15:00",
-      "affiche": "Bournemouth - Hull City Premier League"
-    },
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "16:35",
-      "affiche": "Manchester United - Coventry Premier League"
-    },
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "17:30",
-      "affiche": "Villarreal - Real Sociedad Liga"
-    },
     {
       "date": "Dimanche 6 décembre",
       "heure": "12:00",
@@ -84,46 +64,6 @@
     }
   ],
   "Espagne": [
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "12:00",
-      "affiche": "Nuremberg - Bochum Bundesliga 2"
-    },
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "13:00",
-      "affiche": "Racing Santander - Deportivo La Corogne Liga"
-    },
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "14:30",
-      "affiche": "Fribourg - Hoffenheim Bundesliga"
-    },
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "15:15",
-      "affiche": "Rayo Vallecano - Levante Liga"
-    },
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "18:00",
-      "affiche": "Santa Clara - FC Porto Primeira Liga"
-    },
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "19:30",
-      "affiche": "Hannover 96 - Hertha BSC Bundesliga 2"
-    },
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "20:00",
-      "affiche": "FC Barcelone - Celta Vigo Liga"
-    },
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "20:30",
-      "affiche": "Braga - Arouca Primeira Liga"
-    },
     {
       "date": "Dimanche 6 décembre",
       "heure": "12:30",
@@ -168,19 +108,14 @@
       "date": "Mercredi 9 décembre",
       "heure": "17:45",
       "affiche": "Betis Séville - Côme Ligue des Champions"
+    },
+    {
+      "date": "Vendredi 11 décembre",
+      "heure": "19:30",
+      "affiche": "Hambourg - Schalke 04 Bundesliga"
     }
   ],
   "Italie": [
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "14:00",
-      "affiche": "Monza - Côme Serie A"
-    },
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "17:00",
-      "affiche": "Frosinone - Inter Milan Serie A"
-    },
     {
       "date": "Dimanche 6 décembre",
       "heure": "11:30",
@@ -226,21 +161,6 @@
     }
   ],
   "Autres": [
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "13:45",
-      "affiche": "Thionville Lusitanos - Quevilly Ligue 3"
-    },
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "15:30",
-      "affiche": "Willem II - Feyenoord Eredivisie"
-    },
-    {
-      "date": "Samedi 5 décembre",
-      "heure": "19:00",
-      "affiche": "AZ Alkmaar - PSV Eindhoven Eredivisie"
-    },
     {
       "date": "Dimanche 6 décembre",
       "heure": "00:30",
