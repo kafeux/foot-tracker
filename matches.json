@@ -2,6 +2,11 @@
   "France": [
     {
       "date": "Lundi 7 décembre",
+      "heure": "13:00",
+      "affiche": "Japon U17 - France U17 Coupe du Monde U17"
+    },
+    {
+      "date": "Lundi 7 décembre",
       "heure": "19:45",
       "affiche": "Rodez - Reims Ligue 2"
     },
@@ -66,6 +71,11 @@
       "date": "Samedi 12 décembre",
       "heure": "15:00",
       "affiche": "Fulham - Brentford Premier League"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "15:15",
+      "affiche": "Villarreal - Rayo Vallecano Liga"
     }
   ],
   "Espagne": [
@@ -80,9 +90,19 @@
       "affiche": "Betis Séville - Côme Ligue des Champions"
     },
     {
+      "date": "Mercredi 9 décembre",
+      "heure": "19:00",
+      "affiche": "Rayo Vallecano - Athletic Bilbao Liga"
+    },
+    {
       "date": "Vendredi 11 décembre",
       "heure": "19:30",
       "affiche": "Hambourg - Schalke 04 Bundesliga"
+    },
+    {
+      "date": "Vendredi 11 décembre",
+      "heure": "20:00",
+      "affiche": "Elche - FC Séville Liga"
     },
     {
       "date": "Samedi 12 décembre",
@@ -92,7 +112,12 @@
     {
       "date": "Samedi 12 décembre",
       "heure": "17:30",
-      "affiche": "Monchengladbach - Francfort Bundesliga"
+      "affiche": "Malaga - FC Barcelone Liga"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "20:00",
+      "affiche": "Betis Séville - Racing Santander Liga"
     }
   ],
   "Italie": [
