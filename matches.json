@@ -1,21 +1,6 @@
 {
   "France": [
     {
-      "date": "Dimanche 6 décembre",
-      "heure": "14:00",
-      "affiche": "Troyes - Lyon Ligue 1"
-    },
-    {
-      "date": "Dimanche 6 décembre",
-      "heure": "16:15",
-      "affiche": "Rennes - Brest Ligue 1"
-    },
-    {
-      "date": "Dimanche 6 décembre",
-      "heure": "19:45",
-      "affiche": "Marseille - Nice Ligue 1"
-    },
-    {
       "date": "Lundi 7 décembre",
       "heure": "19:45",
       "affiche": "Rodez - Reims Ligue 2"
@@ -39,19 +24,29 @@
       "date": "Vendredi 11 décembre",
       "heure": "19:45",
       "affiche": "Auxerre - Toulouse Ligue 1"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "13:00",
+      "affiche": "Red Star - Grenoble Ligue 2"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "16:15",
+      "affiche": "PSG - Paris FC Ligue 1"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "19:00",
+      "affiche": "Metz - Reims Ligue 2"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "19:45",
+      "affiche": "Le Havre - Le Mans Ligue 1"
     }
   ],
   "Angleterre": [
-    {
-      "date": "Dimanche 6 décembre",
-      "heure": "12:00",
-      "affiche": "Burnley - Preston Championship"
-    },
-    {
-      "date": "Dimanche 6 décembre",
-      "heure": "20:45",
-      "affiche": "FC Dallas - St. Louis City MLS"
-    },
     {
       "date": "Mardi 8 décembre",
       "heure": "17:45",
@@ -61,44 +56,19 @@
       "date": "Mardi 8 décembre",
       "heure": "20:00",
       "affiche": "Manchester United - RB Leipzig Ligue des Champions"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "12:30",
+      "affiche": "Everton F - Arsenal F Women's Super League"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "15:00",
+      "affiche": "Fulham - Brentford Premier League"
     }
   ],
   "Espagne": [
-    {
-      "date": "Dimanche 6 décembre",
-      "heure": "12:30",
-      "affiche": "Wolfsbourg - FC Magdebourg Bundesliga 2"
-    },
-    {
-      "date": "Dimanche 6 décembre",
-      "heure": "13:00",
-      "affiche": "Osasuna - Elche Liga"
-    },
-    {
-      "date": "Dimanche 6 décembre",
-      "heure": "14:30",
-      "affiche": "Schalke 04 - Borussia Dortmund Bundesliga"
-    },
-    {
-      "date": "Dimanche 6 décembre",
-      "heure": "15:15",
-      "affiche": "Athletic Bilbao - Real Madrid Liga"
-    },
-    {
-      "date": "Dimanche 6 décembre",
-      "heure": "16:30",
-      "affiche": "SV Elversberg - Stuttgart Bundesliga"
-    },
-    {
-      "date": "Dimanche 6 décembre",
-      "heure": "17:30",
-      "affiche": "Getafe - Valence Liga"
-    },
-    {
-      "date": "Dimanche 6 décembre",
-      "heure": "20:00",
-      "affiche": "Atlético Madrid - Betis Séville Liga"
-    },
     {
       "date": "Lundi 7 décembre",
       "heure": "20:00",
@@ -113,23 +83,33 @@
       "date": "Vendredi 11 décembre",
       "heure": "19:30",
       "affiche": "Hambourg - Schalke 04 Bundesliga"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "14:30",
+      "affiche": "Borussia Dortmund - Augsbourg Bundesliga"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "17:30",
+      "affiche": "Monchengladbach - Francfort Bundesliga"
     }
   ],
   "Italie": [
     {
-      "date": "Dimanche 6 décembre",
-      "heure": "11:30",
-      "affiche": "Genoa - Torino Serie A"
-    },
-    {
-      "date": "Dimanche 6 décembre",
-      "heure": "17:00",
-      "affiche": "Juventus Turin - Udinese Serie A"
-    },
-    {
       "date": "Lundi 7 décembre",
       "heure": "17:30",
       "affiche": "Venise - Sassuolo Serie A"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "14:00",
+      "affiche": "Cagliari - Venise Serie A"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "17:00",
+      "affiche": "Lecce - Sassuolo Serie A"
     }
   ],
   "Allemagne": [],
@@ -162,26 +142,6 @@
   ],
   "Autres": [
     {
-      "date": "Dimanche 6 décembre",
-      "heure": "00:30",
-      "affiche": "New England Revolution - Columbus Crew MLS"
-    },
-    {
-      "date": "Dimanche 6 décembre",
-      "heure": "05:00",
-      "affiche": "Sanfrecce Hiroshima - Vissel Kobe J-League"
-    },
-    {
-      "date": "Dimanche 6 décembre",
-      "heure": "13:30",
-      "affiche": "Ajax Amsterdam - Utrecht Eredivisie"
-    },
-    {
-      "date": "Dimanche 6 décembre",
-      "heure": "16:00",
-      "affiche": "Trabzonspor - Çorum FK Süper Lig"
-    },
-    {
       "date": "Lundi 7 décembre",
       "heure": "23:30",
       "affiche": "Vancouver Whitecaps - San Jose Earthquakes MLS"
@@ -190,6 +150,11 @@
       "date": "Jeudi 10 décembre",
       "heure": "19:45",
       "affiche": "Orléans - Caen Ligue 3"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "13:45",
+      "affiche": "Cannes - Bourg-Péronnas Ligue 3"
     }
   ]
 }
