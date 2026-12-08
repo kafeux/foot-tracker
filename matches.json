@@ -1,16 +1,6 @@
 {
   "France": [
     {
-      "date": "Lundi 7 décembre",
-      "heure": "13:00",
-      "affiche": "Japon U17 - France U17 Coupe du Monde U17"
-    },
-    {
-      "date": "Lundi 7 décembre",
-      "heure": "19:45",
-      "affiche": "Rodez - Reims Ligue 2"
-    },
-    {
       "date": "Mercredi 9 décembre",
       "heure": "20:00",
       "affiche": "Lens - Bodo Glimt Ligue des Champions"
@@ -49,6 +39,21 @@
       "date": "Samedi 12 décembre",
       "heure": "19:45",
       "affiche": "Le Havre - Le Mans Ligue 1"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "14:00",
+      "affiche": "Lorient - Lille Ligue 1"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "16:15",
+      "affiche": "Rennes - Monaco Ligue 1"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "19:45",
+      "affiche": "Lyon - Marseille Ligue 1"
     }
   ],
   "Angleterre": [
@@ -79,11 +84,6 @@
     }
   ],
   "Espagne": [
-    {
-      "date": "Lundi 7 décembre",
-      "heure": "20:00",
-      "affiche": "FC Séville - Malaga Liga"
-    },
     {
       "date": "Mercredi 9 décembre",
       "heure": "17:45",
@@ -118,14 +118,44 @@
       "date": "Samedi 12 décembre",
       "heure": "20:00",
       "affiche": "Betis Séville - Racing Santander Liga"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "13:00",
+      "affiche": "Atlético Madrid - Valence Liga"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "14:30",
+      "affiche": "Mayence - Fribourg Bundesliga"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "15:15",
+      "affiche": "Deportivo La Corogne - Athletic Bilbao Liga"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "16:30",
+      "affiche": "Hoffenheim - Bayern Munich Bundesliga"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "17:30",
+      "affiche": "Real Sociedad - Getafe Liga"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "18:30",
+      "affiche": "Werder Brême - Bayer Leverkusen Bundesliga"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "20:00",
+      "affiche": "Real Madrid - Osasuna Liga"
     }
   ],
   "Italie": [
-    {
-      "date": "Lundi 7 décembre",
-      "heure": "17:30",
-      "affiche": "Venise - Sassuolo Serie A"
-    },
     {
       "date": "Samedi 12 décembre",
       "heure": "14:00",
@@ -135,25 +165,20 @@
       "date": "Samedi 12 décembre",
       "heure": "17:00",
       "affiche": "Lecce - Sassuolo Serie A"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "11:30",
+      "affiche": "Lazio Rome - AS Roma Serie A"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "17:00",
+      "affiche": "Parme - Fiorentina Serie A"
     }
   ],
   "Allemagne": [],
   "Europe": [
-    {
-      "date": "Lundi 7 décembre",
-      "heure": "13:45",
-      "affiche": "Pakhtakor - Tractor Sazi Ligue des champions d'Asie"
-    },
-    {
-      "date": "Lundi 7 décembre",
-      "heure": "16:00",
-      "affiche": "Al-Wasl FC - Al-Ittihad Ligue des champions d'Asie"
-    },
-    {
-      "date": "Lundi 7 décembre",
-      "heure": "18:15",
-      "affiche": "Esteghlal FC - Neftchi Ligue des champions d'Asie"
-    },
     {
       "date": "Mardi 8 décembre",
       "heure": "16:00",
@@ -167,11 +192,6 @@
   ],
   "Autres": [
     {
-      "date": "Lundi 7 décembre",
-      "heure": "23:30",
-      "affiche": "Vancouver Whitecaps - San Jose Earthquakes MLS"
-    },
-    {
       "date": "Jeudi 10 décembre",
       "heure": "19:45",
       "affiche": "Orléans - Caen Ligue 3"
@@ -180,6 +200,21 @@
       "date": "Samedi 12 décembre",
       "heure": "13:45",
       "affiche": "Cannes - Bourg-Péronnas Ligue 3"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "11:15",
+      "affiche": "PSV Eindhoven - Telstar Eredivisie"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "13:30",
+      "affiche": "Groningen - Feyenoord Eredivisie"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "19:00",
+      "affiche": "Ajax Amsterdam - Cambuur Eredivisie"
     }
   ]
 }
