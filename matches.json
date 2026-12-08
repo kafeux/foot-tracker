@@ -1,11 +1,6 @@
 {
   "France": [
     {
-      "date": "Mercredi 9 décembre",
-      "heure": "20:00",
-      "affiche": "Lens - Bodo Glimt Ligue des Champions"
-    },
-    {
       "date": "Jeudi 10 décembre",
       "heure": "17:45",
       "affiche": "Marseille - Celta Vigo Ligue Europa"
@@ -65,12 +60,12 @@
     {
       "date": "Mardi 8 décembre",
       "heure": "20:00",
-      "affiche": "Manchester United - RB Leipzig Ligue des Champions"
+      "affiche": "Aston Villa - PSG Ligue des Champions"
     },
     {
-      "date": "Samedi 12 décembre",
-      "heure": "12:30",
-      "affiche": "Everton F - Arsenal F Women's Super League"
+      "date": "Mercredi 9 décembre",
+      "heure": "20:00",
+      "affiche": "Southampton - Burnley Championship"
     },
     {
       "date": "Samedi 12 décembre",
@@ -84,11 +79,6 @@
     }
   ],
   "Espagne": [
-    {
-      "date": "Mercredi 9 décembre",
-      "heure": "17:45",
-      "affiche": "Betis Séville - Côme Ligue des Champions"
-    },
     {
       "date": "Mercredi 9 décembre",
       "heure": "19:00",
@@ -157,6 +147,11 @@
   ],
   "Italie": [
     {
+      "date": "Mercredi 9 décembre",
+      "heure": "17:00",
+      "affiche": "Palmeiras - Toluca Coupe intercontinentale de la FIFA"
+    },
+    {
       "date": "Samedi 12 décembre",
       "heure": "14:00",
       "affiche": "Cagliari - Venise Serie A"
@@ -188,6 +183,16 @@
       "date": "Mardi 8 décembre",
       "heure": "18:15",
       "affiche": "Al-Ahli Saudi - Shabab AlAhli Ligue des champions d'Asie"
+    },
+    {
+      "date": "Mercredi 9 décembre",
+      "heure": "17:45",
+      "affiche": "Slovan Bratislava - Shakhtar Donetsk Ligue des Champions"
+    },
+    {
+      "date": "Jeudi 10 décembre",
+      "heure": "15:30",
+      "affiche": "Kairat Almaty - Universitatea Craiova Ligue Europa Conférence"
     }
   ],
   "Autres": [
