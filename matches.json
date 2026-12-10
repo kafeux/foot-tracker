@@ -2,23 +2,23 @@
   "France": [
     {
       "date": "Jeudi 10 décembre",
-      "heure": "17:45",
-      "affiche": "Marseille - Celta Vigo Ligue Europa"
+      "heure": "20:00",
+      "affiche": "Brighton - Monaco Ligue Europa Conférence"
     },
     {
       "date": "Vendredi 11 décembre",
       "heure": "19:00",
-      "affiche": "Guingamp - Dijon Ligue 2"
-    },
-    {
-      "date": "Vendredi 11 décembre",
-      "heure": "19:45",
-      "affiche": "Auxerre - Toulouse Ligue 1"
+      "affiche": "Nantes - Annecy Ligue 2"
     },
     {
       "date": "Samedi 12 décembre",
       "heure": "13:00",
       "affiche": "Red Star - Grenoble Ligue 2"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "13:45",
+      "affiche": "Amiens - Paris 13 Atletico Ligue 3"
     },
     {
       "date": "Samedi 12 décembre",
@@ -31,37 +31,12 @@
       "affiche": "Metz - Reims Ligue 2"
     },
     {
-      "date": "Samedi 12 décembre",
-      "heure": "19:45",
-      "affiche": "Le Havre - Le Mans Ligue 1"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "14:00",
-      "affiche": "Lorient - Lille Ligue 1"
-    },
-    {
       "date": "Dimanche 13 décembre",
       "heure": "16:15",
       "affiche": "Rennes - Monaco Ligue 1"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "19:45",
-      "affiche": "Lyon - Marseille Ligue 1"
-    },
-    {
-      "date": "Lundi 14 décembre",
-      "heure": "19:45",
-      "affiche": "Sochaux - Montpellier Ligue 2"
     }
   ],
   "Angleterre": [
-    {
-      "date": "Mercredi 9 décembre",
-      "heure": "20:00",
-      "affiche": "Southampton - Burnley Championship"
-    },
     {
       "date": "Samedi 12 décembre",
       "heure": "12:45",
@@ -76,14 +51,34 @@
       "date": "Samedi 12 décembre",
       "heure": "15:15",
       "affiche": "Villarreal - Rayo Vallecano Liga"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "17:30",
+      "affiche": "Manchester City - Chelsea Premier League"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "14:00",
+      "affiche": "Arsenal - Bournemouth Premier League"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "16:30",
+      "affiche": "Coventry - Aston Villa Premier League"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "19:00",
+      "affiche": "Crystal Palace - Manchester United Premier League"
+    },
+    {
+      "date": "Lundi 14 décembre",
+      "heure": "20:00",
+      "affiche": "Hull City - Tottenham Premier League"
     }
   ],
   "Espagne": [
-    {
-      "date": "Mercredi 9 décembre",
-      "heure": "19:00",
-      "affiche": "Rayo Vallecano - Athletic Bilbao Liga"
-    },
     {
       "date": "Vendredi 11 décembre",
       "heure": "19:30",
@@ -98,11 +93,6 @@
       "date": "Samedi 12 décembre",
       "heure": "14:30",
       "affiche": "Borussia Dortmund - Augsbourg Bundesliga"
-    },
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "17:30",
-      "affiche": "Malaga - FC Barcelone Liga"
     },
     {
       "date": "Samedi 12 décembre",
@@ -126,11 +116,6 @@
     },
     {
       "date": "Dimanche 13 décembre",
-      "heure": "16:30",
-      "affiche": "Hoffenheim - Bayern Munich Bundesliga"
-    },
-    {
-      "date": "Dimanche 13 décembre",
       "heure": "17:30",
       "affiche": "Real Sociedad - Getafe Liga"
     },
@@ -143,18 +128,13 @@
       "date": "Dimanche 13 décembre",
       "heure": "20:00",
       "affiche": "Real Madrid - Osasuna Liga"
-    },
-    {
-      "date": "Lundi 14 décembre",
-      "heure": "20:00",
-      "affiche": "Espanyol Barcelone - Celta Vigo Liga"
     }
   ],
   "Italie": [
     {
-      "date": "Mercredi 9 décembre",
-      "heure": "17:00",
-      "affiche": "Palmeiras - Toluca Coupe intercontinentale de la FIFA"
+      "date": "Vendredi 11 décembre",
+      "heure": "19:45",
+      "affiche": "Udinese - Frosinone Serie A"
     },
     {
       "date": "Samedi 12 décembre",
@@ -167,6 +147,11 @@
       "affiche": "Lecce - Sassuolo Serie A"
     },
     {
+      "date": "Samedi 12 décembre",
+      "heure": "19:45",
+      "affiche": "Côme - Bologne Serie A"
+    },
+    {
       "date": "Dimanche 13 décembre",
       "heure": "11:30",
       "affiche": "Lazio Rome - AS Roma Serie A"
@@ -177,22 +162,32 @@
       "affiche": "Parme - Fiorentina Serie A"
     },
     {
+      "date": "Dimanche 13 décembre",
+      "heure": "19:45",
+      "affiche": "Naples - AC Milan Serie A"
+    },
+    {
       "date": "Lundi 14 décembre",
       "heure": "17:30",
       "affiche": "Atalanta - Genoa Serie A"
+    },
+    {
+      "date": "Lundi 14 décembre",
+      "heure": "19:45",
+      "affiche": "Juventus Turin - Monza Serie A"
     }
   ],
   "Allemagne": [],
   "Europe": [
     {
-      "date": "Mercredi 9 décembre",
-      "heure": "17:45",
-      "affiche": "Slovan Bratislava - Shakhtar Donetsk Ligue des Champions"
-    },
-    {
       "date": "Jeudi 10 décembre",
       "heure": "15:30",
       "affiche": "Kairat Almaty - Universitatea Craiova Ligue Europa Conférence"
+    },
+    {
+      "date": "Jeudi 10 décembre",
+      "heure": "17:45",
+      "affiche": "Fribourg - Panathinaikos Ligue Europa Conférence"
     }
   ],
   "Autres": [
@@ -200,11 +195,6 @@
       "date": "Jeudi 10 décembre",
       "heure": "19:45",
       "affiche": "Orléans - Caen Ligue 3"
-    },
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "13:45",
-      "affiche": "Cannes - Bourg-Péronnas Ligue 3"
     },
     {
       "date": "Dimanche 13 décembre",
@@ -215,11 +205,6 @@
       "date": "Dimanche 13 décembre",
       "heure": "13:30",
       "affiche": "Groningen - Feyenoord Eredivisie"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "19:00",
-      "affiche": "Ajax Amsterdam - Cambuur Eredivisie"
     }
   ]
 }
