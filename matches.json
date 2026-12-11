@@ -81,13 +81,18 @@
   "Espagne": [
     {
       "date": "Vendredi 11 décembre",
-      "heure": "19:30",
-      "affiche": "Hambourg - Schalke 04 Bundesliga"
+      "heure": "17:30",
+      "affiche": "Bayern Munich F - Nuremberg F Bundesliga Féminine"
     },
     {
       "date": "Vendredi 11 décembre",
       "heure": "20:00",
       "affiche": "Elche - FC Séville Liga"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "11:00",
+      "affiche": "Werder Breme F - Francfort F Bundesliga Féminine"
     },
     {
       "date": "Samedi 12 décembre",
@@ -98,6 +103,11 @@
       "date": "Samedi 12 décembre",
       "heure": "20:00",
       "affiche": "Betis Séville - Racing Santander Liga"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "20:30",
+      "affiche": "Gil Vicente - Sporting CP Primeira Liga"
     },
     {
       "date": "Dimanche 13 décembre",
@@ -128,6 +138,21 @@
       "date": "Dimanche 13 décembre",
       "heure": "20:00",
       "affiche": "Real Madrid - Osasuna Liga"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "20:30",
+      "affiche": "FC Porto - Estrela Primeira Liga"
+    },
+    {
+      "date": "Lundi 14 décembre",
+      "heure": "17:00",
+      "affiche": "Bayer Leverkusen F - Cologne F Bundesliga Féminine"
+    },
+    {
+      "date": "Lundi 14 décembre",
+      "heure": "20:15",
+      "affiche": "Benfica - Braga Primeira Liga"
     }
   ],
   "Italie": [
@@ -135,6 +160,11 @@
       "date": "Vendredi 11 décembre",
       "heure": "19:45",
       "affiche": "Udinese - Frosinone Serie A"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "11:30",
+      "affiche": "AC Milan F - Fiorentina F Serie A Féminine"
     },
     {
       "date": "Samedi 12 décembre",
@@ -186,14 +216,69 @@
   "Europe": [],
   "Autres": [
     {
+      "date": "Vendredi 11 décembre",
+      "heure": "14:50",
+      "affiche": "Al Kholood - Al-Hilal Saudi Pro League"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "07:00",
+      "affiche": "Gamba Osaka - Tokyo Verdy J-League"
+    },
+    {
+      "date": "Samedi 12 décembre",
+      "heure": "16:00",
+      "affiche": "Eyüpspor - Galatasaray Süper Lig"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "05:00",
+      "affiche": "Sanfrecce Hiroshima - Kashima Antlers J-League"
+    },
+    {
       "date": "Dimanche 13 décembre",
       "heure": "11:15",
       "affiche": "PSV Eindhoven - Telstar Eredivisie"
     },
     {
       "date": "Dimanche 13 décembre",
+      "heure": "12:30",
+      "affiche": "Anderlecht - Charleroi Jupiler Pro League"
+    },
+    {
+      "date": "Dimanche 13 décembre",
       "heure": "13:30",
       "affiche": "Groningen - Feyenoord Eredivisie"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "15:00",
+      "affiche": "Club Bruges - Westerlo Jupiler Pro League"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "15:45",
+      "affiche": "AZ Alkmaar - NEC Nimègue Eredivisie"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "16:00",
+      "affiche": "Fenerbahçe - Trabzonspor Süper Lig"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "18:15",
+      "affiche": "La Gantoise - Saint-Trond Jupiler Pro League"
+    },
+    {
+      "date": "Mardi 15 décembre",
+      "heure": "17:30",
+      "affiche": "Al-Ahli Saudi - Al-Ettifaq Saudi Pro League"
+    },
+    {
+      "date": "Mercredi 16 décembre",
+      "heure": "17:30",
+      "affiche": "Al-Fayha - Al-Nassr Saudi Pro League"
     }
   ]
 }
