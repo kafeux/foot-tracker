@@ -1,11 +1,6 @@
 {
   "France": [
     {
-      "date": "Jeudi 10 décembre",
-      "heure": "20:00",
-      "affiche": "Brighton - Monaco Ligue Europa Conférence"
-    },
-    {
       "date": "Vendredi 11 décembre",
       "heure": "19:00",
       "affiche": "Nantes - Annecy Ligue 2"
@@ -56,6 +51,11 @@
       "date": "Samedi 12 décembre",
       "heure": "17:30",
       "affiche": "Manchester City - Chelsea Premier League"
+    },
+    {
+      "date": "Dimanche 13 décembre",
+      "heure": "12:00",
+      "affiche": "Manchester United F - Brighton F Women's Super League"
     },
     {
       "date": "Dimanche 13 décembre",
@@ -175,27 +175,16 @@
       "date": "Lundi 14 décembre",
       "heure": "19:45",
       "affiche": "Juventus Turin - Monza Serie A"
+    },
+    {
+      "date": "Mercredi 16 décembre",
+      "heure": "20:00",
+      "affiche": "PSG F - Juventus F Ligue des Champions Féminine"
     }
   ],
   "Allemagne": [],
-  "Europe": [
-    {
-      "date": "Jeudi 10 décembre",
-      "heure": "15:30",
-      "affiche": "Kairat Almaty - Universitatea Craiova Ligue Europa Conférence"
-    },
-    {
-      "date": "Jeudi 10 décembre",
-      "heure": "17:45",
-      "affiche": "Fribourg - Panathinaikos Ligue Europa Conférence"
-    }
-  ],
+  "Europe": [],
   "Autres": [
-    {
-      "date": "Jeudi 10 décembre",
-      "heure": "19:45",
-      "affiche": "Orléans - Caen Ligue 3"
-    },
     {
       "date": "Dimanche 13 décembre",
       "heure": "11:15",
