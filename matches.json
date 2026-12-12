@@ -1,11 +1,6 @@
 {
   "France": [
     {
-      "date": "Vendredi 11 décembre",
-      "heure": "19:00",
-      "affiche": "Nantes - Annecy Ligue 2"
-    },
-    {
       "date": "Samedi 12 décembre",
       "heure": "13:00",
       "affiche": "Red Star - Grenoble Ligue 2"
@@ -80,16 +75,6 @@
   ],
   "Espagne": [
     {
-      "date": "Vendredi 11 décembre",
-      "heure": "17:30",
-      "affiche": "Bayern Munich F - Nuremberg F Bundesliga Féminine"
-    },
-    {
-      "date": "Vendredi 11 décembre",
-      "heure": "20:00",
-      "affiche": "Elche - FC Séville Liga"
-    },
-    {
       "date": "Samedi 12 décembre",
       "heure": "11:00",
       "affiche": "Werder Breme F - Francfort F Bundesliga Féminine"
@@ -157,11 +142,6 @@
   ],
   "Italie": [
     {
-      "date": "Vendredi 11 décembre",
-      "heure": "19:45",
-      "affiche": "Udinese - Frosinone Serie A"
-    },
-    {
       "date": "Samedi 12 décembre",
       "heure": "11:30",
       "affiche": "AC Milan F - Fiorentina F Serie A Féminine"
@@ -215,11 +195,6 @@
   "Allemagne": [],
   "Europe": [],
   "Autres": [
-    {
-      "date": "Vendredi 11 décembre",
-      "heure": "14:50",
-      "affiche": "Al Kholood - Al-Hilal Saudi Pro League"
-    },
     {
       "date": "Samedi 12 décembre",
       "heure": "07:00",
@@ -279,6 +254,11 @@
       "date": "Mercredi 16 décembre",
       "heure": "17:30",
       "affiche": "Al-Fayha - Al-Nassr Saudi Pro League"
+    },
+    {
+      "date": "Jeudi 17 décembre",
+      "heure": "14:45",
+      "affiche": "Al Riyadh - Al-Ittihad Saudi Pro League"
     }
   ]
 }
