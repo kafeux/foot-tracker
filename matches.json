@@ -1,52 +1,12 @@
 {
   "France": [
     {
-      "date": "Samedi 12 décembre",
-      "heure": "13:00",
-      "affiche": "Red Star - Grenoble Ligue 2"
-    },
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "13:45",
-      "affiche": "Amiens - Paris 13 Atletico Ligue 3"
-    },
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "16:15",
-      "affiche": "PSG - Paris FC Ligue 1"
-    },
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "19:00",
-      "affiche": "Metz - Reims Ligue 2"
-    },
-    {
       "date": "Dimanche 13 décembre",
       "heure": "16:15",
       "affiche": "Rennes - Monaco Ligue 1"
     }
   ],
   "Angleterre": [
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "12:45",
-      "affiche": "Chelsea F - London City Lionesses Women's Super League"
-    },
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "15:00",
-      "affiche": "Fulham - Brentford Premier League"
-    },
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "15:15",
-      "affiche": "Villarreal - Rayo Vallecano Liga"
-    },
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "17:30",
-      "affiche": "Manchester City - Chelsea Premier League"
-    },
     {
       "date": "Dimanche 13 décembre",
       "heure": "12:00",
@@ -74,26 +34,6 @@
     }
   ],
   "Espagne": [
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "11:00",
-      "affiche": "Werder Breme F - Francfort F Bundesliga Féminine"
-    },
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "14:30",
-      "affiche": "Borussia Dortmund - Augsbourg Bundesliga"
-    },
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "20:00",
-      "affiche": "Betis Séville - Racing Santander Liga"
-    },
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "20:30",
-      "affiche": "Gil Vicente - Sporting CP Primeira Liga"
-    },
     {
       "date": "Dimanche 13 décembre",
       "heure": "13:00",
@@ -138,29 +78,14 @@
       "date": "Lundi 14 décembre",
       "heure": "20:15",
       "affiche": "Benfica - Braga Primeira Liga"
+    },
+    {
+      "date": "Vendredi 18 décembre",
+      "heure": "19:30",
+      "affiche": "Bayern Munich - Werder Brême Bundesliga"
     }
   ],
   "Italie": [
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "11:30",
-      "affiche": "AC Milan F - Fiorentina F Serie A Féminine"
-    },
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "14:00",
-      "affiche": "Cagliari - Venise Serie A"
-    },
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "17:00",
-      "affiche": "Lecce - Sassuolo Serie A"
-    },
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "19:45",
-      "affiche": "Côme - Bologne Serie A"
-    },
     {
       "date": "Dimanche 13 décembre",
       "heure": "11:30",
@@ -190,21 +115,21 @@
       "date": "Mercredi 16 décembre",
       "heure": "20:00",
       "affiche": "PSG F - Juventus F Ligue des Champions Féminine"
+    },
+    {
+      "date": "Vendredi 18 décembre",
+      "heure": "17:30",
+      "affiche": "Frosinone - Lazio Rome Serie A"
+    },
+    {
+      "date": "Vendredi 18 décembre",
+      "heure": "19:45",
+      "affiche": "Lecce - Inter Milan Serie A"
     }
   ],
   "Allemagne": [],
   "Europe": [],
   "Autres": [
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "07:00",
-      "affiche": "Gamba Osaka - Tokyo Verdy J-League"
-    },
-    {
-      "date": "Samedi 12 décembre",
-      "heure": "16:00",
-      "affiche": "Eyüpspor - Galatasaray Süper Lig"
-    },
     {
       "date": "Dimanche 13 décembre",
       "heure": "05:00",
