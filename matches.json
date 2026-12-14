@@ -1,74 +1,28 @@
 {
-  "France": [
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "16:15",
-      "affiche": "Rennes - Monaco Ligue 1"
-    }
-  ],
+  "France": [],
   "Angleterre": [
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "12:00",
-      "affiche": "Manchester United F - Brighton F Women's Super League"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "14:00",
-      "affiche": "Arsenal - Bournemouth Premier League"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "16:30",
-      "affiche": "Coventry - Aston Villa Premier League"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "19:00",
-      "affiche": "Crystal Palace - Manchester United Premier League"
-    },
     {
       "date": "Lundi 14 décembre",
       "heure": "20:00",
       "affiche": "Hull City - Tottenham Premier League"
+    },
+    {
+      "date": "Samedi 19 décembre",
+      "heure": "12:30",
+      "affiche": "Brentford - Newcastle Premier League"
+    },
+    {
+      "date": "Samedi 19 décembre",
+      "heure": "15:00",
+      "affiche": "Manchester City - Hull City Premier League"
+    },
+    {
+      "date": "Samedi 19 décembre",
+      "heure": "17:30",
+      "affiche": "Liverpool - Tottenham Premier League"
     }
   ],
   "Espagne": [
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "13:00",
-      "affiche": "Atlético Madrid - Valence Liga"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "14:30",
-      "affiche": "Mayence - Fribourg Bundesliga"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "15:15",
-      "affiche": "Deportivo La Corogne - Athletic Bilbao Liga"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "17:30",
-      "affiche": "Real Sociedad - Getafe Liga"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "18:30",
-      "affiche": "Werder Brême - Bayer Leverkusen Bundesliga"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "20:00",
-      "affiche": "Real Madrid - Osasuna Liga"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "20:30",
-      "affiche": "FC Porto - Estrela Primeira Liga"
-    },
     {
       "date": "Lundi 14 décembre",
       "heure": "17:00",
@@ -83,24 +37,29 @@
       "date": "Vendredi 18 décembre",
       "heure": "19:30",
       "affiche": "Bayern Munich - Werder Brême Bundesliga"
+    },
+    {
+      "date": "Samedi 19 décembre",
+      "heure": "13:00",
+      "affiche": "FC Séville - Racing Santander Liga"
+    },
+    {
+      "date": "Samedi 19 décembre",
+      "heure": "14:30",
+      "affiche": "Mayence - Cologne Bundesliga"
+    },
+    {
+      "date": "Samedi 19 décembre",
+      "heure": "15:15",
+      "affiche": "Valence - Espanyol Barcelone Liga"
+    },
+    {
+      "date": "Samedi 19 décembre",
+      "heure": "20:00",
+      "affiche": "FC Barcelone - Real Sociedad Liga"
     }
   ],
   "Italie": [
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "11:30",
-      "affiche": "Lazio Rome - AS Roma Serie A"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "17:00",
-      "affiche": "Parme - Fiorentina Serie A"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "19:45",
-      "affiche": "Naples - AC Milan Serie A"
-    },
     {
       "date": "Lundi 14 décembre",
       "heure": "17:30",
@@ -125,51 +84,26 @@
       "date": "Vendredi 18 décembre",
       "heure": "19:45",
       "affiche": "Lecce - Inter Milan Serie A"
+    },
+    {
+      "date": "Samedi 19 décembre",
+      "heure": "14:00",
+      "affiche": "Sassuolo - Parme Serie A"
+    },
+    {
+      "date": "Samedi 19 décembre",
+      "heure": "17:00",
+      "affiche": "AC Milan - Côme Serie A"
+    },
+    {
+      "date": "Samedi 19 décembre",
+      "heure": "19:45",
+      "affiche": "AS Roma - Juventus Turin Serie A"
     }
   ],
   "Allemagne": [],
   "Europe": [],
   "Autres": [
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "05:00",
-      "affiche": "Sanfrecce Hiroshima - Kashima Antlers J-League"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "11:15",
-      "affiche": "PSV Eindhoven - Telstar Eredivisie"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "12:30",
-      "affiche": "Anderlecht - Charleroi Jupiler Pro League"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "13:30",
-      "affiche": "Groningen - Feyenoord Eredivisie"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "15:00",
-      "affiche": "Club Bruges - Westerlo Jupiler Pro League"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "15:45",
-      "affiche": "AZ Alkmaar - NEC Nimègue Eredivisie"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "16:00",
-      "affiche": "Fenerbahçe - Trabzonspor Süper Lig"
-    },
-    {
-      "date": "Dimanche 13 décembre",
-      "heure": "18:15",
-      "affiche": "La Gantoise - Saint-Trond Jupiler Pro League"
-    },
     {
       "date": "Mardi 15 décembre",
       "heure": "17:30",
