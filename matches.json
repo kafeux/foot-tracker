@@ -1,15 +1,31 @@
 {
-  "France": [],
-  "Angleterre": [
+  "France": [
     {
-      "date": "Lundi 14 décembre",
+      "date": "Jeudi 17 décembre",
       "heure": "20:00",
-      "affiche": "Hull City - Tottenham Premier League"
+      "affiche": "Monaco - Lincoln Red Imps FC Ligue Europa Conférence"
     },
+    {
+      "date": "Vendredi 18 décembre",
+      "heure": "17:00",
+      "affiche": "Nice - Toulouse Coupe de France"
+    },
+    {
+      "date": "Vendredi 18 décembre",
+      "heure": "20:00",
+      "affiche": "Pontarlier - Saint-Étienne Coupe de France"
+    }
+  ],
+  "Angleterre": [
     {
       "date": "Samedi 19 décembre",
       "heure": "12:30",
       "affiche": "Brentford - Newcastle Premier League"
+    },
+    {
+      "date": "Samedi 19 décembre",
+      "heure": "12:45",
+      "affiche": "Brighton F - Chelsea F Women's Super League"
     },
     {
       "date": "Samedi 19 décembre",
@@ -20,19 +36,24 @@
       "date": "Samedi 19 décembre",
       "heure": "17:30",
       "affiche": "Liverpool - Tottenham Premier League"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "12:00",
+      "affiche": "Charlton Athletic F - Arsenal F Women's Super League"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "14:00",
+      "affiche": "Brighton - Ipswich Premier League"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "16:30",
+      "affiche": "Arsenal - Manchester United Premier League"
     }
   ],
   "Espagne": [
-    {
-      "date": "Lundi 14 décembre",
-      "heure": "17:00",
-      "affiche": "Bayer Leverkusen F - Cologne F Bundesliga Féminine"
-    },
-    {
-      "date": "Lundi 14 décembre",
-      "heure": "20:15",
-      "affiche": "Benfica - Braga Primeira Liga"
-    },
     {
       "date": "Vendredi 18 décembre",
       "heure": "19:30",
@@ -57,18 +78,43 @@
       "date": "Samedi 19 décembre",
       "heure": "20:00",
       "affiche": "FC Barcelone - Real Sociedad Liga"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "13:00",
+      "affiche": "Rayo Vallecano - Malaga Liga"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "14:30",
+      "affiche": "Fribourg - Stuttgart Bundesliga"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "15:15",
+      "affiche": "Celta Vigo - Atlético Madrid Liga"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "17:30",
+      "affiche": "Alavés - Elche Liga"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "18:30",
+      "affiche": "Schalke 04 - Monchengladbach Bundesliga"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "20:00",
+      "affiche": "Deportivo La Corogne - Real Madrid Liga"
     }
   ],
   "Italie": [
     {
-      "date": "Lundi 14 décembre",
-      "heure": "17:30",
-      "affiche": "Atalanta - Genoa Serie A"
-    },
-    {
-      "date": "Lundi 14 décembre",
-      "heure": "19:45",
-      "affiche": "Juventus Turin - Monza Serie A"
+      "date": "Mercredi 16 décembre",
+      "heure": "16:00",
+      "affiche": "PSG - Mamelodi Sundowns Coupe intercontinentale de la FIFA"
     },
     {
       "date": "Mercredi 16 décembre",
@@ -99,10 +145,31 @@
       "date": "Samedi 19 décembre",
       "heure": "19:45",
       "affiche": "AS Roma - Juventus Turin Serie A"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "11:30",
+      "affiche": "Fiorentina - Bologne Serie A"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "17:00",
+      "affiche": "Genoa - Udinese Serie A"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "19:45",
+      "affiche": "Atalanta - Naples Serie A"
     }
   ],
   "Allemagne": [],
-  "Europe": [],
+  "Europe": [
+    {
+      "date": "Mardi 15 décembre",
+      "heure": "18:00",
+      "affiche": "Europa Fc - Malaga Coupe d'Espagne"
+    }
+  ],
   "Autres": [
     {
       "date": "Mardi 15 décembre",
@@ -110,14 +177,44 @@
       "affiche": "Al-Ahli Saudi - Al-Ettifaq Saudi Pro League"
     },
     {
+      "date": "Mardi 15 décembre",
+      "heure": "20:00",
+      "affiche": "Bologne - Palerme Coupe d'Italie"
+    },
+    {
       "date": "Mercredi 16 décembre",
       "heure": "17:30",
       "affiche": "Al-Fayha - Al-Nassr Saudi Pro League"
     },
     {
+      "date": "Mercredi 16 décembre",
+      "heure": "18:00",
+      "affiche": "Gérone - Alavés Coupe d'Espagne"
+    },
+    {
+      "date": "Mercredi 16 décembre",
+      "heure": "19:30",
+      "affiche": "Crystal Palace - Sunderland League Cup"
+    },
+    {
       "date": "Jeudi 17 décembre",
       "heure": "14:45",
       "affiche": "Al Riyadh - Al-Ittihad Saudi Pro League"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "13:30",
+      "affiche": "Feyenoord - Twente Eredivisie"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "15:45",
+      "affiche": "GO Ahead Eagles - Ajax Amsterdam Eredivisie"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "19:00",
+      "affiche": "PSV Eindhoven - PEC Zwolle Eredivisie"
     }
   ]
 }
