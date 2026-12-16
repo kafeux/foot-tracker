@@ -132,11 +132,6 @@
   ],
   "Italie": [
     {
-      "date": "Mercredi 16 décembre",
-      "heure": "20:00",
-      "affiche": "PSG F - Juventus F Ligue des Champions Féminine"
-    },
-    {
       "date": "Vendredi 18 décembre",
       "heure": "19:45",
       "affiche": "Lecce - Inter Milan Serie A"
@@ -176,26 +171,6 @@
     }
   ],
   "Autres": [
-    {
-      "date": "Mercredi 16 décembre",
-      "heure": "16:00",
-      "affiche": "Al-Fayha - Al-Nassr Saudi Pro League"
-    },
-    {
-      "date": "Mercredi 16 décembre",
-      "heure": "17:45",
-      "affiche": "GVVV Veenendaal - Feyenoord Coupe des Pays-Bas"
-    },
-    {
-      "date": "Mercredi 16 décembre",
-      "heure": "18:00",
-      "affiche": "Gérone - Alavés Coupe d'Espagne"
-    },
-    {
-      "date": "Mercredi 16 décembre",
-      "heure": "19:30",
-      "affiche": "Crystal Palace - Sunderland League Cup"
-    },
     {
       "date": "Jeudi 17 décembre",
       "heure": "14:45",
