@@ -7,11 +7,6 @@
     },
     {
       "date": "Vendredi 18 décembre",
-      "heure": "17:00",
-      "affiche": "Nice - Toulouse Coupe de France"
-    },
-    {
-      "date": "Vendredi 18 décembre",
       "heure": "20:00",
       "affiche": "Marseille F - Montpellier F D1 Féminine"
     },
@@ -69,6 +64,11 @@
     }
   ],
   "Espagne": [
+    {
+      "date": "Vendredi 18 décembre",
+      "heure": "17:30",
+      "affiche": "Francfort F - Fribourg F Bundesliga Féminine"
+    },
     {
       "date": "Vendredi 18 décembre",
       "heure": "19:30",
@@ -138,11 +138,6 @@
     },
     {
       "date": "Vendredi 18 décembre",
-      "heure": "17:30",
-      "affiche": "Frosinone - Lazio Rome Serie A"
-    },
-    {
-      "date": "Vendredi 18 décembre",
       "heure": "19:45",
       "affiche": "Lecce - Inter Milan Serie A"
     },
@@ -173,12 +168,23 @@
     }
   ],
   "Allemagne": [],
-  "Europe": [],
+  "Europe": [
+    {
+      "date": "Vendredi 18 décembre",
+      "heure": "16:00",
+      "affiche": "Pyramids FC - Al Hilal Omdurman Ligue des champions de la CAF"
+    }
+  ],
   "Autres": [
     {
       "date": "Mercredi 16 décembre",
       "heure": "16:00",
       "affiche": "Al-Fayha - Al-Nassr Saudi Pro League"
+    },
+    {
+      "date": "Mercredi 16 décembre",
+      "heure": "17:45",
+      "affiche": "GVVV Veenendaal - Feyenoord Coupe des Pays-Bas"
     },
     {
       "date": "Mercredi 16 décembre",
@@ -194,6 +200,16 @@
       "date": "Jeudi 17 décembre",
       "heure": "14:45",
       "affiche": "Al Riyadh - Al-Ittihad Saudi Pro League"
+    },
+    {
+      "date": "Jeudi 17 décembre",
+      "heure": "16:00",
+      "affiche": "Al-Hilal - Abha Saudi Pro League"
+    },
+    {
+      "date": "Jeudi 17 décembre",
+      "heure": "18:00",
+      "affiche": "FC Andorre - Tenerife Coupe d'Espagne"
     },
     {
       "date": "Samedi 19 décembre",
