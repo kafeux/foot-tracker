@@ -76,6 +76,11 @@
     },
     {
       "date": "Samedi 19 décembre",
+      "heure": "11:00",
+      "affiche": "Cologne F - Stuttgart F Bundesliga Féminine"
+    },
+    {
+      "date": "Samedi 19 décembre",
       "heure": "13:00",
       "affiche": "FC Séville - Racing Santander Liga"
     },
@@ -188,6 +193,21 @@
     },
     {
       "date": "Samedi 19 décembre",
+      "heure": "02:00",
+      "affiche": "Vancouver Whitecaps - New England Revolution MLS"
+    },
+    {
+      "date": "Samedi 19 décembre",
+      "heure": "15:30",
+      "affiche": "Excelsior - AZ Alkmaar Eredivisie"
+    },
+    {
+      "date": "Samedi 19 décembre",
+      "heure": "16:00",
+      "affiche": "Al-Qadisiyah FC - Al-Ahli Saudi Supercoupe d'Arabie Saoudite"
+    },
+    {
+      "date": "Samedi 19 décembre",
       "heure": "19:45",
       "affiche": "Charleroi - Racing Genk Jupiler Pro League"
     },
@@ -200,6 +220,11 @@
       "date": "Dimanche 20 décembre",
       "heure": "15:45",
       "affiche": "GO Ahead Eagles - Ajax Amsterdam Eredivisie"
+    },
+    {
+      "date": "Dimanche 20 décembre",
+      "heure": "16:00",
+      "affiche": "Al-Nassr - Al Kholood Supercoupe d'Arabie Saoudite"
     },
     {
       "date": "Dimanche 20 décembre",
