@@ -1,11 +1,6 @@
 {
   "France": [
     {
-      "date": "Jeudi 17 décembre",
-      "heure": "20:00",
-      "affiche": "Monaco - Lincoln Red Imps FC Ligue Europa Conférence"
-    },
-    {
       "date": "Vendredi 18 décembre",
       "heure": "20:00",
       "affiche": "Marseille F - Montpellier F D1 Féminine"
@@ -176,21 +171,6 @@
     }
   ],
   "Autres": [
-    {
-      "date": "Jeudi 17 décembre",
-      "heure": "14:45",
-      "affiche": "Al Riyadh - Al-Ittihad Saudi Pro League"
-    },
-    {
-      "date": "Jeudi 17 décembre",
-      "heure": "16:00",
-      "affiche": "Al-Hilal - Abha Saudi Pro League"
-    },
-    {
-      "date": "Jeudi 17 décembre",
-      "heure": "18:00",
-      "affiche": "FC Andorre - Tenerife Coupe d'Espagne"
-    },
     {
       "date": "Samedi 19 décembre",
       "heure": "02:00",
