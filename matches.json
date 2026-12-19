@@ -62,7 +62,7 @@
     {
       "date": "Samedi 19 décembre",
       "heure": "13:00",
-      "affiche": "FC Séville - Racing Santander Liga"
+      "affiche": "Sabadell - Las Palmas Liga 2"
     },
     {
       "date": "Samedi 19 décembre",
@@ -72,12 +72,12 @@
     {
       "date": "Samedi 19 décembre",
       "heure": "15:15",
-      "affiche": "Valence - Espanyol Barcelone Liga"
+      "affiche": "AD Ceuta FC - Eibar Liga 2"
     },
     {
       "date": "Samedi 19 décembre",
       "heure": "20:00",
-      "affiche": "FC Barcelone - Real Sociedad Liga"
+      "affiche": "Almeria - Valladolid Liga 2"
     },
     {
       "date": "Dimanche 20 décembre",
@@ -87,7 +87,7 @@
     {
       "date": "Dimanche 20 décembre",
       "heure": "13:00",
-      "affiche": "Rayo Vallecano - Malaga Liga"
+      "affiche": "Albacete - Majorque Liga 2"
     },
     {
       "date": "Dimanche 20 décembre",
@@ -97,12 +97,12 @@
     {
       "date": "Dimanche 20 décembre",
       "heure": "15:15",
-      "affiche": "Celta Vigo - Atlético Madrid Liga"
+      "affiche": "Tenerife - Oviedo Liga 2"
     },
     {
       "date": "Dimanche 20 décembre",
       "heure": "17:30",
-      "affiche": "Alavés - Elche Liga"
+      "affiche": "Sporting Gijon - Leganés Liga 2"
     },
     {
       "date": "Dimanche 20 décembre",
@@ -112,7 +112,22 @@
     {
       "date": "Dimanche 20 décembre",
       "heure": "20:00",
-      "affiche": "Deportivo La Corogne - Real Madrid Liga"
+      "affiche": "Castellón - Grenade Liga 2"
+    },
+    {
+      "date": "Lundi 21 décembre",
+      "heure": "18:45",
+      "affiche": "Rio Ave - Benfica Primeira Liga"
+    },
+    {
+      "date": "Lundi 21 décembre",
+      "heure": "19:30",
+      "affiche": "Celta de Vigo II - Eldense Liga 2"
+    },
+    {
+      "date": "Lundi 21 décembre",
+      "heure": "20:45",
+      "affiche": "Famalicao - FC Porto Primeira Liga"
     }
   ],
   "Italie": [
@@ -152,6 +167,16 @@
     },
     {
       "date": "Samedi 19 décembre",
+      "heure": "06:00",
+      "affiche": "Vissel Kobe - Yokohama FM J-League"
+    },
+    {
+      "date": "Samedi 19 décembre",
+      "heure": "07:00",
+      "affiche": "Kawasaki Frontale - Kashiwa Reysol J-League"
+    },
+    {
+      "date": "Samedi 19 décembre",
       "heure": "15:30",
       "affiche": "Excelsior - AZ Alkmaar Eredivisie"
     },
@@ -184,6 +209,11 @@
       "date": "Dimanche 20 décembre",
       "heure": "19:00",
       "affiche": "PSV Eindhoven - PEC Zwolle Eredivisie"
+    },
+    {
+      "date": "Lundi 21 décembre",
+      "heure": "17:00",
+      "affiche": "Trabzonspor - Kocaelispor Süper Lig"
     }
   ]
 }
