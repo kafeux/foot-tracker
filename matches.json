@@ -1,37 +1,12 @@
 {
   "France": [
     {
-      "date": "Samedi 19 décembre",
-      "heure": "12:00",
-      "affiche": "St. Pauli - Hertha BSC Bundesliga 2"
-    },
-    {
       "date": "Dimanche 20 décembre",
       "heure": "13:45",
       "affiche": "Lyon - Nancy Coupe de France"
     }
   ],
   "Angleterre": [
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "12:30",
-      "affiche": "Brentford - Newcastle Premier League"
-    },
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "12:45",
-      "affiche": "Brighton F - Chelsea F Women's Super League"
-    },
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "15:00",
-      "affiche": "Manchester City - Hull City Premier League"
-    },
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "17:30",
-      "affiche": "Liverpool - Tottenham Premier League"
-    },
     {
       "date": "Dimanche 20 décembre",
       "heure": "12:00",
@@ -54,31 +29,6 @@
     }
   ],
   "Espagne": [
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "11:00",
-      "affiche": "Cologne F - Stuttgart F Bundesliga Féminine"
-    },
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "13:00",
-      "affiche": "Sabadell - Las Palmas Liga 2"
-    },
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "14:30",
-      "affiche": "Mayence - Cologne Bundesliga"
-    },
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "15:15",
-      "affiche": "AD Ceuta FC - Eibar Liga 2"
-    },
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "20:00",
-      "affiche": "Almeria - Valladolid Liga 2"
-    },
     {
       "date": "Dimanche 20 décembre",
       "heure": "12:30",
@@ -132,16 +82,6 @@
   ],
   "Italie": [
     {
-      "date": "Samedi 19 décembre",
-      "heure": "14:00",
-      "affiche": "Sassuolo - Parme Serie A"
-    },
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "17:00",
-      "affiche": "AC Milan - Côme Serie A"
-    },
-    {
       "date": "Dimanche 20 décembre",
       "heure": "11:30",
       "affiche": "Fiorentina - Bologne Serie A"
@@ -160,36 +100,6 @@
   "Allemagne": [],
   "Europe": [],
   "Autres": [
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "02:00",
-      "affiche": "Vancouver Whitecaps - New England Revolution MLS"
-    },
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "06:00",
-      "affiche": "Vissel Kobe - Yokohama FM J-League"
-    },
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "07:00",
-      "affiche": "Kawasaki Frontale - Kashiwa Reysol J-League"
-    },
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "15:30",
-      "affiche": "Excelsior - AZ Alkmaar Eredivisie"
-    },
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "16:00",
-      "affiche": "Al-Qadisiyah FC - Al-Ahli Saudi Supercoupe d'Arabie Saoudite"
-    },
-    {
-      "date": "Samedi 19 décembre",
-      "heure": "19:45",
-      "affiche": "Charleroi - Racing Genk Jupiler Pro League"
-    },
     {
       "date": "Dimanche 20 décembre",
       "heure": "13:30",
