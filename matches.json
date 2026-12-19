@@ -1,11 +1,6 @@
 {
   "France": [
     {
-      "date": "Vendredi 18 décembre",
-      "heure": "20:00",
-      "affiche": "Marseille F - Montpellier F D1 Féminine"
-    },
-    {
       "date": "Samedi 19 décembre",
       "heure": "12:00",
       "affiche": "St. Pauli - Hertha BSC Bundesliga 2"
@@ -59,16 +54,6 @@
     }
   ],
   "Espagne": [
-    {
-      "date": "Vendredi 18 décembre",
-      "heure": "17:30",
-      "affiche": "Francfort F - Fribourg F Bundesliga Féminine"
-    },
-    {
-      "date": "Vendredi 18 décembre",
-      "heure": "19:30",
-      "affiche": "Bayern Munich - Werder Brême Bundesliga"
-    },
     {
       "date": "Samedi 19 décembre",
       "heure": "11:00",
@@ -132,11 +117,6 @@
   ],
   "Italie": [
     {
-      "date": "Vendredi 18 décembre",
-      "heure": "19:45",
-      "affiche": "Lecce - Inter Milan Serie A"
-    },
-    {
       "date": "Samedi 19 décembre",
       "heure": "14:00",
       "affiche": "Sassuolo - Parme Serie A"
@@ -163,13 +143,7 @@
     }
   ],
   "Allemagne": [],
-  "Europe": [
-    {
-      "date": "Vendredi 18 décembre",
-      "heure": "16:00",
-      "affiche": "Pyramids FC - Al Hilal Omdurman Ligue des champions de la CAF"
-    }
-  ],
+  "Europe": [],
   "Autres": [
     {
       "date": "Samedi 19 décembre",
