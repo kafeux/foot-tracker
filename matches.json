@@ -1,69 +1,33 @@
 {
-  "France": [
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "13:45",
-      "affiche": "Lyon - Nancy Coupe de France"
-    }
-  ],
+  "France": [],
   "Angleterre": [
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "12:00",
-      "affiche": "Charlton Athletic F - Arsenal F Women's Super League"
-    },
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "14:00",
-      "affiche": "Brighton - Ipswich Premier League"
-    },
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "16:30",
-      "affiche": "Arsenal - Manchester United Premier League"
-    },
     {
       "date": "Lundi 21 décembre",
       "heure": "20:00",
       "affiche": "Chelsea - Aston Villa Premier League"
+    },
+    {
+      "date": "Samedi 26 décembre",
+      "heure": "12:30",
+      "affiche": "Aston Villa - Leeds Premier League"
+    },
+    {
+      "date": "Samedi 26 décembre",
+      "heure": "15:00",
+      "affiche": "Fulham - Brighton Premier League"
+    },
+    {
+      "date": "Samedi 26 décembre",
+      "heure": "17:30",
+      "affiche": "Hull City - Liverpool Premier League"
+    },
+    {
+      "date": "Samedi 26 décembre",
+      "heure": "20:00",
+      "affiche": "Newcastle - Manchester City Premier League"
     }
   ],
   "Espagne": [
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "12:30",
-      "affiche": "Hannover 96 - Kaiserslautern Bundesliga 2"
-    },
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "13:00",
-      "affiche": "Albacete - Majorque Liga 2"
-    },
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "14:30",
-      "affiche": "Fribourg - Stuttgart Bundesliga"
-    },
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "15:15",
-      "affiche": "Tenerife - Oviedo Liga 2"
-    },
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "17:30",
-      "affiche": "Sporting Gijon - Leganés Liga 2"
-    },
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "18:30",
-      "affiche": "Schalke 04 - Monchengladbach Bundesliga"
-    },
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "20:00",
-      "affiche": "Castellón - Grenade Liga 2"
-    },
     {
       "date": "Lundi 21 décembre",
       "heure": "18:45",
@@ -80,46 +44,10 @@
       "affiche": "Famalicao - FC Porto Primeira Liga"
     }
   ],
-  "Italie": [
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "11:30",
-      "affiche": "Fiorentina - Bologne Serie A"
-    },
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "17:00",
-      "affiche": "Genoa - Udinese Serie A"
-    },
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "19:45",
-      "affiche": "Atalanta - Naples Serie A"
-    }
-  ],
+  "Italie": [],
   "Allemagne": [],
   "Europe": [],
   "Autres": [
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "13:30",
-      "affiche": "Feyenoord - Twente Eredivisie"
-    },
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "15:45",
-      "affiche": "GO Ahead Eagles - Ajax Amsterdam Eredivisie"
-    },
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "16:00",
-      "affiche": "Al-Nassr - Al Kholood Supercoupe d'Arabie Saoudite"
-    },
-    {
-      "date": "Dimanche 20 décembre",
-      "heure": "19:00",
-      "affiche": "PSV Eindhoven - PEC Zwolle Eredivisie"
-    },
     {
       "date": "Lundi 21 décembre",
       "heure": "17:00",
