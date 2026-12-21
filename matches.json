@@ -30,6 +30,11 @@
   "Espagne": [
     {
       "date": "Lundi 21 décembre",
+      "heure": "17:00",
+      "affiche": "Wolfsbourg F - Union Berlin F Bundesliga Féminine"
+    },
+    {
+      "date": "Lundi 21 décembre",
       "heure": "18:45",
       "affiche": "Rio Ave - Benfica Primeira Liga"
     },
@@ -42,16 +47,32 @@
       "date": "Lundi 21 décembre",
       "heure": "20:45",
       "affiche": "Famalicao - FC Porto Primeira Liga"
+    },
+    {
+      "date": "Mardi 22 décembre",
+      "heure": "18:45",
+      "affiche": "Braga - Academico Viseu Primeira Liga"
+    },
+    {
+      "date": "Mardi 22 décembre",
+      "heure": "20:45",
+      "affiche": "Sporting CP - Estoril Primeira Liga"
     }
   ],
-  "Italie": [],
+  "Italie": [
+    {
+      "date": "Mardi 22 décembre",
+      "heure": "20:00",
+      "affiche": "Inter Milan - Lazio Rome Supercoupe d'Italie"
+    }
+  ],
   "Allemagne": [],
   "Europe": [],
   "Autres": [
     {
       "date": "Lundi 21 décembre",
-      "heure": "17:00",
-      "affiche": "Trabzonspor - Kocaelispor Süper Lig"
+      "heure": "14:45",
+      "affiche": "Al Riyadh - Al-Hilal Saudi Pro League"
     }
   ]
 }
