@@ -2,11 +2,6 @@
   "France": [],
   "Angleterre": [
     {
-      "date": "Lundi 21 décembre",
-      "heure": "20:00",
-      "affiche": "Chelsea - Aston Villa Premier League"
-    },
-    {
       "date": "Samedi 26 décembre",
       "heure": "12:30",
       "affiche": "Aston Villa - Leeds Premier League"
@@ -25,29 +20,24 @@
       "date": "Samedi 26 décembre",
       "heure": "20:00",
       "affiche": "Newcastle - Manchester City Premier League"
+    },
+    {
+      "date": "Dimanche 27 décembre",
+      "heure": "14:00",
+      "affiche": "Coventry - Chelsea Premier League"
+    },
+    {
+      "date": "Dimanche 27 décembre",
+      "heure": "16:30",
+      "affiche": "Manchester United - Nottingham Forest Premier League"
+    },
+    {
+      "date": "Dimanche 27 décembre",
+      "heure": "19:00",
+      "affiche": "Crystal Palace - Arsenal Premier League"
     }
   ],
   "Espagne": [
-    {
-      "date": "Lundi 21 décembre",
-      "heure": "17:00",
-      "affiche": "Wolfsbourg F - Union Berlin F Bundesliga Féminine"
-    },
-    {
-      "date": "Lundi 21 décembre",
-      "heure": "18:45",
-      "affiche": "Rio Ave - Benfica Primeira Liga"
-    },
-    {
-      "date": "Lundi 21 décembre",
-      "heure": "19:30",
-      "affiche": "Celta de Vigo II - Eldense Liga 2"
-    },
-    {
-      "date": "Lundi 21 décembre",
-      "heure": "20:45",
-      "affiche": "Famalicao - FC Porto Primeira Liga"
-    },
     {
       "date": "Mardi 22 décembre",
       "heure": "18:45",
@@ -68,11 +58,5 @@
   ],
   "Allemagne": [],
   "Europe": [],
-  "Autres": [
-    {
-      "date": "Lundi 21 décembre",
-      "heure": "14:45",
-      "affiche": "Al Riyadh - Al-Hilal Saudi Pro League"
-    }
-  ]
+  "Autres": []
 }
