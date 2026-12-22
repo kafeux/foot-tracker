@@ -58,5 +58,11 @@
   ],
   "Allemagne": [],
   "Europe": [],
-  "Autres": []
+  "Autres": [
+    {
+      "date": "Mercredi 23 décembre",
+      "heure": "16:00",
+      "affiche": "Al-Nassr - Al-Ahli Saudi Supercoupe d'Arabie Saoudite"
+    }
+  ]
 }
