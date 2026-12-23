@@ -37,25 +37,8 @@
       "affiche": "Crystal Palace - Arsenal Premier League"
     }
   ],
-  "Espagne": [
-    {
-      "date": "Mardi 22 décembre",
-      "heure": "18:45",
-      "affiche": "Braga - Academico Viseu Primeira Liga"
-    },
-    {
-      "date": "Mardi 22 décembre",
-      "heure": "20:45",
-      "affiche": "Sporting CP - Estoril Primeira Liga"
-    }
-  ],
-  "Italie": [
-    {
-      "date": "Mardi 22 décembre",
-      "heure": "20:00",
-      "affiche": "Inter Milan - Lazio Rome Supercoupe d'Italie"
-    }
-  ],
+  "Espagne": [],
+  "Italie": [],
   "Allemagne": [],
   "Europe": [],
   "Autres": [
