@@ -37,10 +37,32 @@
       "affiche": "Crystal Palace - Arsenal Premier League"
     }
   ],
-  "Espagne": [],
+  "Espagne": [
+    {
+      "date": "Dimanche 27 décembre",
+      "heure": "15:30",
+      "affiche": "Santa Clara - Estrela Primeira Liga"
+    },
+    {
+      "date": "Lundi 28 décembre",
+      "heure": "18:00",
+      "affiche": "Maritimo - Braga Primeira Liga"
+    },
+    {
+      "date": "Lundi 28 décembre",
+      "heure": "20:45",
+      "affiche": "FC Porto - Nacional Primeira Liga"
+    }
+  ],
   "Italie": [],
   "Allemagne": [],
-  "Europe": [],
+  "Europe": [
+    {
+      "date": "Dimanche 27 décembre",
+      "heure": "16:00",
+      "affiche": "Al-Nassr - Al-Wasl FC Ligue des champions d'Asie"
+    }
+  ],
   "Autres": [
     {
       "date": "Mercredi 23 décembre",
