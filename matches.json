@@ -35,6 +35,16 @@
       "date": "Dimanche 27 décembre",
       "heure": "19:00",
       "affiche": "Crystal Palace - Arsenal Premier League"
+    },
+    {
+      "date": "Mardi 29 décembre",
+      "heure": "19:30",
+      "affiche": "Tottenham - Brighton Premier League"
+    },
+    {
+      "date": "Mardi 29 décembre",
+      "heure": "20:15",
+      "affiche": "Everton - Manchester City Premier League"
     }
   ],
   "Espagne": [
@@ -52,6 +62,11 @@
       "date": "Lundi 28 décembre",
       "heure": "20:45",
       "affiche": "FC Porto - Nacional Primeira Liga"
+    },
+    {
+      "date": "Mardi 29 décembre",
+      "heure": "20:45",
+      "affiche": "Benfica - Sporting CP Primeira Liga"
     }
   ],
   "Italie": [],
@@ -63,11 +78,5 @@
       "affiche": "Al-Nassr - Al-Wasl FC Ligue des champions d'Asie"
     }
   ],
-  "Autres": [
-    {
-      "date": "Mercredi 23 décembre",
-      "heure": "16:00",
-      "affiche": "Al-Ahli Saudi - Al-Nassr Supercoupe d'Arabie Saoudite"
-    }
-  ]
+  "Autres": []
 }
