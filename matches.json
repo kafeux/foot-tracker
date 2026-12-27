@@ -73,5 +73,16 @@
       "affiche": "Al-Nassr - Al-Wasl FC Ligue des champions d'Asie"
     }
   ],
-  "Autres": []
+  "Autres": [
+    {
+      "date": "Dimanche 27 décembre",
+      "heure": "12:30",
+      "affiche": "Anderlecht - Saint-Trond Jupiler Pro League"
+    },
+    {
+      "date": "Dimanche 27 décembre",
+      "heure": "17:30",
+      "affiche": "La Gantoise - Anvers Jupiler Pro League"
+    }
+  ]
 }
