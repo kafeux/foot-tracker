@@ -19,6 +19,11 @@
       "date": "Samedi 2 janvier",
       "heure": "20:00",
       "affiche": "Monaco - Nice Ligue 1"
+    },
+    {
+      "date": "Dimanche 3 janvier",
+      "heure": "16:15",
+      "affiche": "Lille - Strasbourg Ligue 1"
     }
   ],
   "Angleterre": [
@@ -61,19 +66,24 @@
       "date": "Samedi 2 janvier",
       "heure": "17:30",
       "affiche": "Bournemouth - Aston Villa Premier League"
+    },
+    {
+      "date": "Dimanche 3 janvier",
+      "heure": "13:00",
+      "affiche": "Villarreal - FC Séville Liga"
+    },
+    {
+      "date": "Dimanche 3 janvier",
+      "heure": "14:00",
+      "affiche": "Chelsea - Newcastle Premier League"
+    },
+    {
+      "date": "Dimanche 3 janvier",
+      "heure": "16:30",
+      "affiche": "Manchester City - Tottenham Premier League"
     }
   ],
   "Espagne": [
-    {
-      "date": "Lundi 28 décembre",
-      "heure": "18:00",
-      "affiche": "Maritimo - Braga Primeira Liga"
-    },
-    {
-      "date": "Lundi 28 décembre",
-      "heure": "20:45",
-      "affiche": "FC Porto - Nacional Primeira Liga"
-    },
     {
       "date": "Mardi 29 décembre",
       "heure": "20:45",
@@ -83,6 +93,21 @@
       "date": "Samedi 2 janvier",
       "heure": "15:15",
       "affiche": "Levante - Valence Liga"
+    },
+    {
+      "date": "Dimanche 3 janvier",
+      "heure": "15:15",
+      "affiche": "Real Madrid - Getafe Liga"
+    },
+    {
+      "date": "Dimanche 3 janvier",
+      "heure": "17:30",
+      "affiche": "Malaga - Elche Liga"
+    },
+    {
+      "date": "Dimanche 3 janvier",
+      "heure": "20:00",
+      "affiche": "Celta Vigo - Deportivo La Corogne Liga"
     }
   ],
   "Italie": [
@@ -105,6 +130,21 @@
       "date": "Samedi 2 janvier",
       "heure": "19:45",
       "affiche": "Monza - AC Milan Serie A"
+    },
+    {
+      "date": "Dimanche 3 janvier",
+      "heure": "11:30",
+      "affiche": "Inter Milan - Sassuolo Serie A"
+    },
+    {
+      "date": "Dimanche 3 janvier",
+      "heure": "17:00",
+      "affiche": "Parme - Naples Serie A"
+    },
+    {
+      "date": "Dimanche 3 janvier",
+      "heure": "19:45",
+      "affiche": "Bologne - Juventus Turin Serie A"
     }
   ],
   "Allemagne": [],
