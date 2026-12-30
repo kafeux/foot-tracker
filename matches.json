@@ -24,19 +24,14 @@
       "date": "Dimanche 3 janvier",
       "heure": "16:15",
       "affiche": "Lille - Strasbourg Ligue 1"
+    },
+    {
+      "date": "Lundi 4 janvier",
+      "heure": "19:45",
+      "affiche": "Annecy - Saint-Étienne Ligue 2"
     }
   ],
   "Angleterre": [
-    {
-      "date": "Mardi 29 décembre",
-      "heure": "19:30",
-      "affiche": "Tottenham - Brighton Premier League"
-    },
-    {
-      "date": "Mardi 29 décembre",
-      "heure": "20:15",
-      "affiche": "Everton - Manchester City Premier League"
-    },
     {
       "date": "Mercredi 30 décembre",
       "heure": "19:30",
@@ -85,11 +80,6 @@
   ],
   "Espagne": [
     {
-      "date": "Mardi 29 décembre",
-      "heure": "20:45",
-      "affiche": "Benfica - Sporting CP Primeira Liga"
-    },
-    {
       "date": "Samedi 2 janvier",
       "heure": "15:15",
       "affiche": "Levante - Valence Liga"
@@ -108,6 +98,11 @@
       "date": "Dimanche 3 janvier",
       "heure": "20:00",
       "affiche": "Celta Vigo - Deportivo La Corogne Liga"
+    },
+    {
+      "date": "Lundi 4 janvier",
+      "heure": "20:00",
+      "affiche": "Betis Séville - Alavés Liga"
     }
   ],
   "Italie": [
