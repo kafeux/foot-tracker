@@ -43,7 +43,7 @@
       "affiche": "Ipswich - Chelsea Premier League"
     },
     {
-      "date": "Mercredi 30 décembre",
+      "date": "Jeudi 31 décembre",
       "heure": "20:00",
       "affiche": "Leeds - Everton Premier League"
     },
@@ -144,5 +144,21 @@
   ],
   "Allemagne": [],
   "Europe": [],
-  "Autres": []
+  "Autres": [
+    {
+      "date": "Jeudi 31 décembre",
+      "heure": "17:00",
+      "affiche": "Al-Ittihad - Al-Taawoun Saudi Pro League"
+    },
+    {
+      "date": "Jeudi 31 décembre",
+      "heure": "16:30",
+      "affiche": "Al-Nassr - Al-Hilal Saudi Pro League"
+    },
+    {
+      "date": "Samedi 2 janvier",
+      "heure": "16:30",
+      "affiche": "Al-Qadisiyah FC - Al Khaleej Saudi Pro League"
+    }
+  ]
 }
