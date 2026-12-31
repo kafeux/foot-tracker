@@ -33,16 +33,6 @@
   ],
   "Angleterre": [
     {
-      "date": "Mercredi 30 décembre",
-      "heure": "19:30",
-      "affiche": "Manchester United - Sunderland Premier League"
-    },
-    {
-      "date": "Mercredi 30 décembre",
-      "heure": "20:15",
-      "affiche": "Ipswich - Chelsea Premier League"
-    },
-    {
       "date": "Jeudi 31 décembre",
       "heure": "20:00",
       "affiche": "Leeds - Everton Premier League"
@@ -76,6 +66,16 @@
       "date": "Dimanche 3 janvier",
       "heure": "16:30",
       "affiche": "Manchester City - Tottenham Premier League"
+    },
+    {
+      "date": "Mardi 5 janvier",
+      "heure": "19:30",
+      "affiche": "Arsenal - Brentford Premier League"
+    },
+    {
+      "date": "Mardi 5 janvier",
+      "heure": "20:15",
+      "affiche": "Sunderland - Liverpool Premier League"
     }
   ],
   "Espagne": [
@@ -140,6 +140,16 @@
       "date": "Dimanche 3 janvier",
       "heure": "19:45",
       "affiche": "Bologne - Juventus Turin Serie A"
+    },
+    {
+      "date": "Mardi 5 janvier",
+      "heure": "17:30",
+      "affiche": "Genoa - Monza Serie A"
+    },
+    {
+      "date": "Mardi 5 janvier",
+      "heure": "19:45",
+      "affiche": "AC Milan - Fiorentina Serie A"
     }
   ],
   "Allemagne": [],
