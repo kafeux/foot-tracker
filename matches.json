@@ -33,7 +33,7 @@
   ],
   "Angleterre": [
     {
-      "date": "Jeudi 31 décembre",
+      "date": "Aujourd'hui",
       "heure": "20:00",
       "affiche": "Leeds - Everton Premier League"
     },
@@ -76,6 +76,16 @@
       "date": "Mardi 5 janvier",
       "heure": "20:15",
       "affiche": "Sunderland - Liverpool Premier League"
+    },
+    {
+      "date": "Mercredi 6 janvier",
+      "heure": "19:30",
+      "affiche": "Fulham - Tottenham Premier League"
+    },
+    {
+      "date": "Mercredi 6 janvier",
+      "heure": "20:15",
+      "affiche": "Leeds - Manchester City Premier League"
     }
   ],
   "Espagne": [
@@ -150,18 +160,33 @@
       "date": "Mardi 5 janvier",
       "heure": "19:45",
       "affiche": "AC Milan - Fiorentina Serie A"
+    },
+    {
+      "date": "Mercredi 6 janvier",
+      "heure": "11:30",
+      "affiche": "Juventus Turin - Torino Serie A"
+    },
+    {
+      "date": "Mercredi 6 janvier",
+      "heure": "14:00",
+      "affiche": "Frosinone - Bologne Serie A"
+    },
+    {
+      "date": "Mercredi 6 janvier",
+      "heure": "17:00",
+      "affiche": "Atalanta - Côme Serie A"
+    },
+    {
+      "date": "Mercredi 6 janvier",
+      "heure": "19:45",
+      "affiche": "Lazio Rome - Inter Milan Serie A"
     }
   ],
   "Allemagne": [],
   "Europe": [],
   "Autres": [
     {
-      "date": "Jeudi 31 décembre",
-      "heure": "17:00",
-      "affiche": "Al-Ittihad - Al-Taawoun Saudi Pro League"
-    },
-    {
-      "date": "Jeudi 31 décembre",
+      "date": "Aujourd'hui",
       "heure": "16:30",
       "affiche": "Al-Nassr - Al-Hilal Saudi Pro League"
     },
