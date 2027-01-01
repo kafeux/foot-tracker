@@ -2,11 +2,6 @@
   "France": [
     {
       "date": "Samedi 2 janvier",
-      "heure": "13:00",
-      "affiche": "Metz - Nancy Ligue 2"
-    },
-    {
-      "date": "Samedi 2 janvier",
       "heure": "16:00",
       "affiche": "Brest - Marseille Ligue 1"
     },
@@ -28,10 +23,20 @@
     {
       "date": "Lundi 4 janvier",
       "heure": "19:45",
-      "affiche": "Annecy - Saint-Étienne Ligue 2"
+      "affiche": "Reims - Laval Ligue 2"
     }
   ],
   "Angleterre": [
+    {
+      "date": "Aujourd'hui",
+      "heure": "15:00",
+      "affiche": "Wrexham - Bolton Championship"
+    },
+    {
+      "date": "Aujourd'hui",
+      "heure": "17:30",
+      "affiche": "Burnley - Sheffield United Championship"
+    },
     {
       "date": "Aujourd'hui",
       "heure": "20:00",
@@ -51,11 +56,6 @@
       "date": "Samedi 2 janvier",
       "heure": "17:30",
       "affiche": "Bournemouth - Aston Villa Premier League"
-    },
-    {
-      "date": "Dimanche 3 janvier",
-      "heure": "13:00",
-      "affiche": "Villarreal - FC Séville Liga"
     },
     {
       "date": "Dimanche 3 janvier",
@@ -91,8 +91,18 @@
   "Espagne": [
     {
       "date": "Samedi 2 janvier",
+      "heure": "13:00",
+      "affiche": "Eibar - Real Sociedad II Liga 2"
+    },
+    {
+      "date": "Samedi 2 janvier",
       "heure": "15:15",
-      "affiche": "Levante - Valence Liga"
+      "affiche": "Gérone - Sabadell Liga 2"
+    },
+    {
+      "date": "Dimanche 3 janvier",
+      "heure": "13:00",
+      "affiche": "Cordoba - FC Andorre Liga 2"
     },
     {
       "date": "Dimanche 3 janvier",
