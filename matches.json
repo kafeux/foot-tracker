@@ -90,6 +90,11 @@
       "affiche": "Gérone - Sabadell Liga 2"
     },
     {
+      "date": "Samedi 2 janvier",
+      "heure": "20:30",
+      "affiche": "Sporting CP - Santa Clara Primeira Liga"
+    },
+    {
       "date": "Dimanche 3 janvier",
       "heure": "13:00",
       "affiche": "Cordoba - FC Andorre Liga 2"
@@ -97,22 +102,27 @@
     {
       "date": "Dimanche 3 janvier",
       "heure": "15:15",
-      "affiche": "Real Madrid - Getafe Liga"
+      "affiche": "Cadix - Albacete Liga 2"
     },
     {
       "date": "Dimanche 3 janvier",
       "heure": "17:30",
-      "affiche": "Malaga - Elche Liga"
+      "affiche": "Las Palmas - Tenerife Liga 2"
     },
     {
       "date": "Dimanche 3 janvier",
       "heure": "20:00",
-      "affiche": "Celta Vigo - Deportivo La Corogne Liga"
+      "affiche": "Majorque - Sporting Gijon Liga 2"
+    },
+    {
+      "date": "Lundi 4 janvier",
+      "heure": "18:00",
+      "affiche": "Leganés - Celta de Vigo II Liga 2"
     },
     {
       "date": "Lundi 4 janvier",
       "heure": "20:00",
-      "affiche": "Betis Séville - Alavés Liga"
+      "affiche": "Eldense - AD Ceuta FC Liga 2"
     }
   ],
   "Italie": [
