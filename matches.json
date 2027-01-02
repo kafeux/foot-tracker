@@ -28,21 +28,6 @@
   ],
   "Angleterre": [
     {
-      "date": "Aujourd'hui",
-      "heure": "15:00",
-      "affiche": "Wrexham - Bolton Championship"
-    },
-    {
-      "date": "Aujourd'hui",
-      "heure": "17:30",
-      "affiche": "Burnley - Sheffield United Championship"
-    },
-    {
-      "date": "Aujourd'hui",
-      "heure": "20:00",
-      "affiche": "Leeds - Everton Premier League"
-    },
-    {
       "date": "Samedi 2 janvier",
       "heure": "12:30",
       "affiche": "Brighton - Manchester United Premier League"
@@ -86,6 +71,11 @@
       "date": "Mercredi 6 janvier",
       "heure": "20:15",
       "affiche": "Leeds - Manchester City Premier League"
+    },
+    {
+      "date": "Jeudi 7 janvier",
+      "heure": "20:00",
+      "affiche": "Manchester United - Newcastle Premier League"
     }
   ],
   "Espagne": [
@@ -190,16 +180,21 @@
       "date": "Mercredi 6 janvier",
       "heure": "19:45",
       "affiche": "Lazio Rome - Inter Milan Serie A"
+    },
+    {
+      "date": "Jeudi 7 janvier",
+      "heure": "17:30",
+      "affiche": "Sassuolo - Udinese Serie A"
+    },
+    {
+      "date": "Jeudi 7 janvier",
+      "heure": "19:45",
+      "affiche": "Naples - Cagliari Serie A"
     }
   ],
   "Allemagne": [],
   "Europe": [],
   "Autres": [
-    {
-      "date": "Aujourd'hui",
-      "heure": "16:30",
-      "affiche": "Al-Nassr - Al-Hilal Saudi Pro League"
-    },
     {
       "date": "Samedi 2 janvier",
       "heure": "16:30",
